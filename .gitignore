@@ -1,3 +1,5 @@
 build/.build-state.json
 __pycache__/
 *.pyc
+.gitnexus
+resume.pdf
