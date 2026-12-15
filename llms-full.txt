@@ -4216,7 +4216,7 @@ generated: true
  - Built **enterprise chargeback logging **— AI spend attributed by team across all foundation-model workloads, enabling org-wide cost accountability Payment System Integration — Data Engineering Mar – May 2026 TSYS + Finicity unification — personal-loans data across disparate systems · Lambda + DynamoDB
  - Built **GraphQL data-product API **across 3 ETL schemas — one interface replacing per-consumer integration work
  - Multi-step orchestration across payment processor + external providers — consumers get complete data, no call coordination required Historic-Account Migration — Data Engineering Jan – Feb 2026 Legacy COBOL account data · S3 → Snowflake
- - **Config-as-code migration **on a managed orchestration platform — zero consumer downtime, cutover ran behind existing views throughout: a go/no-go ceremony per batch, symmetric diffs on materialized views, and regular statistical tests on performance
+ - **Migrated recoveries and historic-account datasets covering ~10M accounts in waves**, part of a 10,000+ dataset program — config-as-code on a managed orchestration platform, zero consumer downtime with cutover behind existing views: a go/no-go ceremony per wave, symmetric diffs on materialized views, and regular statistical tests on performance
  - Unified data ontology across legacy/target — migrated records consistent on new platform Senior Data Engineer — Platform & Integration Sep 2024 – Dec 2025 Large-scale migration program · Databricks, Snowflake, Kafka · Scala, Python, Java, SQL on AWS
  - **1,000+ dataset migrations **(6 pattern types); **250+ streaming **with zero downtime
  - Replaced shell-script ETL — release velocity **1–10 → 20–25 datasets/cycle **
