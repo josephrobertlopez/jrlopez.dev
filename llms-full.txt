@@ -4218,7 +4218,7 @@ generated: true
  - Multi-step orchestration across payment processor + external providers — consumers get complete data, no call coordination required Historic-Account Migration — Data Engineering Jan – Feb 2026 Legacy COBOL account data · S3 → Snowflake
  - **Migrated ~250 datasets in waves: **~200 in the recoveries domain plus 50 TSYS historic backfills covering ~10M accounts. Config-as-code on a managed orchestration platform, zero consumer downtime with cutover behind existing views: a go/no-go ceremony per wave, symmetric diffs on materialized views, and regular statistical tests on performance.
  - Unified data ontology across legacy/target — migrated records consistent on new platform Senior Data Engineer — Platform & Integration Sep 2024 – Dec 2025 Large-scale migration program · Databricks, Snowflake, Kafka · Scala, Python, Java, SQL on AWS
- - **~250 dataset migrations **(6 pattern types); **250+ streaming **with zero downtime
+ - **~250 dataset migrations **(6 pattern types); migrated **10 Kafka topics across 5 Java microservices **with agentic test-driven development, and wrote specs so teammates could run local smoke tests before and after each change
  - Replaced shell-script ETL — release velocity **1–10 → 20–25 datasets/cycle **
  - Config-driven validation across ~1,500 datasets — **3 min → 30 sec/dataset **, ~62 hrs eliminated per cycle
  - One of **7 engineers selected **org-wide for AI coding pilot
